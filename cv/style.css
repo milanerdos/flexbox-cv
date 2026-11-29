@@ -1,0 +1,230 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #f6f0e5;
+    color: #40382f;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+header {
+    display: flex;
+    min-height: 240px;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    padding: 32px 20px;
+    border-bottom: 4px solid #8b6b47;
+    background-color: #5c4832;
+    background-image: linear-gradient(rgba(54, 39, 23, 0.72), rgba(54, 39, 23, 0.72)), url("bolyai.jpg");
+    background-position: center;
+    background-size: cover;
+    color: #fff;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    text-transform: uppercase;
+}
+
+header p {
+    margin: 8px 0 0;
+    font-size: 1.15rem;
+    font-style: italic;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin: 0 auto 24px;
+    padding: 0 16px;
+}
+
+nav a {
+    padding: 8px 14px;
+    border: 1px solid #8b6b47;
+    border-radius: 4px;
+    color: #6a4e32;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: #8b6b47;
+    color: #fff;
+}
+
+section {
+    width: min(800px, calc(100% - 32px));
+    margin: 0 auto 20px;
+    padding: 20px 24px;
+    border: 1px solid #e1d3bc;
+    border-radius: 6px;
+    background-color: #fffaf1;
+}
+
+section h2 {
+    margin-top: 0;
+    color: #6a4e32;
+}
+
+#tanulmanyok ul {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 0;
+    padding: 0 0 0 20px;
+    border-left: 2px solid #cdbb9e;
+    list-style: none;
+}
+
+#tanulmanyok li {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 14px 16px;
+    border: 1px solid #e1d3bc;
+    border-radius: 6px;
+    background-color: #f6f0e5;
+}
+
+#tanulmanyok li::before {
+    position: absolute;
+    top: 20px;
+    left: -27px;
+    width: 10px;
+    height: 10px;
+    border: 3px solid #fffaf1;
+    border-radius: 50%;
+    background-color: #8b6b47;
+    content: "";
+}
+
+.tanulmany-ev {
+    color: #8b6b47;
+    font-size: 0.85rem;
+    font-weight: bold;
+    letter-spacing: 0.04em;
+}
+
+#tanulmanyok a {
+    color: #6a4e32;
+    font-size: 0.95rem;
+    font-weight: bold;
+    text-decoration: none;
+    border-bottom: 1px solid #cdbb9e;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+#tanulmanyok a:hover {
+    color: #8b6b47;
+    border-color: #8b6b47;
+}
+
+#tanulmanyok a:focus-visible {
+    outline: 2px solid #8b6b47;
+    outline-offset: 3px;
+}
+
+section p {
+    text-align: justify;
+}
+
+section img {
+    display: block;
+    width: min(100%, 500px);
+    height: auto;
+    margin: 16px auto;
+    border: 4px solid #fffaf1;
+    border-radius: 10px;
+    box-shadow: 0 8px 18px rgba(90, 65, 38, 0.18);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+section img:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(90, 65, 38, 0.22);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th,
+td {
+    padding: 8px 12px;
+    border: 1px solid #cdbb9e;
+    text-align: left;
+}
+
+th {
+    background-color: #eee2cc;
+    font-weight: bold;
+}
+
+#hobbik ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#hobbik li {
+    display: flex;
+    flex: 1 1 160px;
+    min-height: 72px;
+    align-items: center;
+    justify-content: center;
+    padding: 14px;
+    border: 1px solid #e1d3bc;
+    border-left: 4px solid #8b6b47;
+    border-radius: 4px;
+    background-color: #f6f0e5;
+    font-weight: bold;
+    text-align: center;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+#hobbik li:hover {
+    transform: translateY(-2px);
+    background-color: #eee2cc;
+    box-shadow: 0 4px 10px rgba(90, 65, 38, 0.12);
+}
+
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px 20px;
+    width: min(800px, calc(100% - 32px));
+    margin: 0 auto 20px;
+    padding: 16px 24px;
+    border-top: 2px solid #cdbb9e;
+    color: #6a4e32;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 500px) {
+    section {
+        padding: 16px;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+}
